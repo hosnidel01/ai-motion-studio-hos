@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "ai-motion-studio",
+  "version": "1.0.0",
+  "description": "A modular motion graphics, 3D, AI video, editing, captions, and audio skill suite for Claude Code.",
+  "author": {
+    "name": "Hosni Del"
+  },
+  "repository": "https://github.com/hosnidel01/ai-motion-studio-hos",
+  "license": "MIT",
+  "keywords": [
+    "motion-graphics",
+    "video-editing",
+    "3d",
+    "ai-video",
+    "captions",
+    "audio",
+    "claude-code"
+  ]
+}
