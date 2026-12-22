@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ai-motion-studio-marketplace",
+  "owner": {
+    "name": "Hosni Del"
+  },
+  "metadata": {
+    "description": "Claude Code marketplace for AI Motion Studio skills."
+  },
+  "plugins": [
+    {
+      "name": "ai-motion-studio",
+      "source": "./",
+      "description": "Six modular skills for motion graphics, 3D/CAD, AI video, editing, captions, and voice/audio."
+    }
+  ]
+}
