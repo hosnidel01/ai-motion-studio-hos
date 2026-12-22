@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": [
+        "mcp-for-blender"
+      ],
+      "env": {
+        "BLENDER_HOST": "localhost",
+        "BLENDER_PORT": "9876"
+      }
+    }
+  },
+  "_notes": [
+    "Requires Blender 3.0+ with the mcp-for-blender addon installed and listening on port 9876.",
+    "Upstream repo: https://github.com/ahujasid/mcp-for-blender (GPL-3.0 >= v2.4.0).",
+    "Copy the mcpServers block into Claude Desktop, Cursor (~/.cursor/mcp.json), or Codex MCP config."
+  ]
+}

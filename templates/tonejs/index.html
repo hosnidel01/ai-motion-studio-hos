@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AI Motion Studio — Tone.js BPM Synth Score (@GMIDave)</title>
+  <style>
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      background: #090b10; color: #f8fafc; font-family: system-ui, sans-serif;
+    }
+    button {
+      padding: 16px 32px; font-size: 18px; font-weight: 700; border-radius: 999px;
+      border: 1px solid #38bdf8; background: #0f172a; color: #7dd3fc; cursor: pointer;
+    }
+    button:hover { background: #1e293b; }
+  </style>
+  <script src="https://unpkg.com/tone@15.0.4/build/Tone.js"></script>
+</head>
+<body>
+  <button id="play">Play 124 BPM Studio Stinger (@GMIDave)</button>
+  <script>
+    document.getElementById("play").addEventListener("click", async () => {
+      await Tone.start();
+      Tone.getTransport().bpm.value = 124;
+
+      const reverb = new Tone.Reverb({ decay: 2.4, wet: 0.35 }).toDestination();
+      const synth = new Tone.PolySynth(Tone.Synth, {
+        oscillator: { type: "sawtooth" },
+        envelope: { attack: 0.02, decay: 0.25, sustain: 0.2, release: 0.9 },
+      }).connect(reverb);
+
+      const now = Tone.now();
+      const chords = [
+        ["C3", "G3", "D4", "E4"],
+        ["A2", "E3", "B3", "C4"],
+        ["F2", "C3", "G3", "A3"],
+        ["G2", "D3", "A3", "B3"],
+      ];
+      chords.forEach((chord, idx) => {
+        synth.triggerAttackRelease(chord, "2n", now + idx * 0.96);
+      });
+    });
+  </script>
+</body>
+</html>
